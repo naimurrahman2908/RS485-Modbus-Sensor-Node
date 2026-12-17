@@ -2,7 +2,7 @@
 
 A 4-layer industrial sensor node designed in **Altium Designer**, based on the **STM32F103** microcontroller. The board reads local temperature and humidity data over **I2C** and transmits it over a rugged **RS485 Modbus RTU** bus.
 
-![3D PCB Render](Images/3D PCB.png)
+![3D PCB Render](Images/3D_PCB.png)
 
 ---
 
